@@ -73,6 +73,9 @@
 .team-card{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:22px 20px 24px;border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface);min-width:0}
 .team-avatar{display:grid;place-items:center;width:56px;height:56px;margin-bottom:16px;border:1px solid var(--light);border-radius:50%;background:var(--light);color:#000;font-weight:600;letter-spacing:.02em}
 .team-card:nth-child(even) .team-avatar{background:none;color:var(--light)}
+/* Team photos: each one covers the initials; if a photo is missing, the initials show. */
+.team-avatar{position:relative;overflow:hidden;width:88px;height:88px;font-size:1.15rem}
+.team-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .team-card h3{font:700 1.3rem/1.15 var(--display);letter-spacing:-.02em;text-wrap:balance}
 .team-card p{font-size:.92rem;color:var(--muted)}
 
