@@ -28,8 +28,8 @@ export default function Footer() {
         <div className="footer-cols">
           <nav aria-label="Explore">
             <strong>Explore</strong>
-            <a href="/events.html">Events</a>
-            <a href="/venues.html">Venues</a>
+            <a href="/events">Events</a>
+            <a href="/venues">Venues</a>
             <a href="/#venue">3D Venue View</a>
           </nav>
           <nav aria-label="Company">

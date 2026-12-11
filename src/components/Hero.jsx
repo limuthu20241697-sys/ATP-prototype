@@ -13,7 +13,7 @@ export default function Hero() {
   function handleSubmit(e) {
     e.preventDefault();
     const q = search.trim();
-    location.href = q ? `/events.html?q=${encodeURIComponent(q)}` : '/events.html';
+    location.href = q ? `/events?q=${encodeURIComponent(q)}` : '/events';
   }
 
   return (
@@ -47,7 +47,7 @@ export default function Hero() {
         </form>
         <p className="hero-cities rise" style={{ '--d': '330ms' }} id="heroCities">
           {cities.map((city) => (
-            <a key={city} href={`/events.html?city=${encodeURIComponent(city)}`}>{city}</a>
+            <a key={city} href={`/events?city=${encodeURIComponent(city)}`}>{city}</a>
           ))}
         </p>
       </div>

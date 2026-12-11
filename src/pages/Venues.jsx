@@ -1,4 +1,4 @@
-// PART 4 (Hansadi) · VENUES PAGE (venues.html). One card per venue, built from the events list:
+// PART 4 (Hansadi) · VENUES PAGE (/venues). One card per venue, built from the events list:
 // the venue's photo, its city, the events coming up there, and a "Get directions" link that opens Google Maps.
 import { useEffect } from 'react';
 import events from '../data/events.js';
@@ -33,7 +33,7 @@ function VenueCard({ v }) {
         </ul>
         <div className="venue-actions">
           <a className="btn btn-primary" href={routeLink(v)} target="_blank" rel="noopener">Get directions <span className="sr-only">(opens Google Maps)</span></a>
-          <a className="btn btn-line" href={`/events.html?q=${encodeURIComponent(v.venue)}`}>See events</a>
+          <a className="btn btn-line" href={`/events?q=${encodeURIComponent(v.venue)}`}>See events</a>
         </div>
       </div>
     </article>

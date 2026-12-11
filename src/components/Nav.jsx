@@ -39,12 +39,12 @@ export default function Nav() {
       </a>
       {/* Clicking a link closes the phone menu */}
       <nav className={open ? 'nav-links open' : 'nav-links'} id="navLinks" aria-label="Main" onClick={(e) => { if (e.target.closest('a')) setOpen(false); }}>
-        <a href="/events.html" aria-current={here('/events')}>Events</a>
-        <a href="/venues.html" aria-current={here('/venues')}>Venues</a>
+        <a href="/events" aria-current={here('/events')}>Events</a>
+        <a href="/venues" aria-current={here('/venues')}>Venues</a>
         <a href="/#team">Team</a>
       </nav>
       <div className="nav-actions">
-        <a className="btn btn-primary btn-sm" href="/signup.html">Sign Up</a>
+        <a className="btn btn-primary btn-sm" href="/signup">Sign Up</a>
         <button
           className="icon-btn nav-toggle"
           id="navToggle"

@@ -1,4 +1,4 @@
-// PART 4 (Hansadi) · ALL EVENTS PAGE (events.html). The same filter bar and cards as the home page,
+// PART 4 (Hansadi) · ALL EVENTS PAGE (/events). The same filter bar and cards as the home page,
 // but with no limit on how many show.
 import { useEffect } from 'react';
 import EventList from '../components/EventList.jsx';

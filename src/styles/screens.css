@@ -90,7 +90,7 @@
 .newsletter .news-privacy{grid-column:1/-1;margin-top:2px;font-size:.9rem;color:var(--muted);text-align:center}
 .news-privacy button{font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 
-/* ===== PART 4 (Hansadi) · VENUES PAGE (venues.html): a grid of venue cards, each with a photo, upcoming dates and two buttons. ===== */
+/* ===== PART 4 (Hansadi) · VENUES PAGE (/venues): a grid of venue cards, each with a photo, upcoming dates and two buttons. ===== */
 .venue-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .venue-card{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden;background:var(--surface)}
 .venue-card .photo{aspect-ratio:16/10}
@@ -103,7 +103,7 @@
 @media (max-width:1180px){.venue-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.venue-grid{grid-template-columns:minmax(0,1fr)}}
 
-/* ===== PART 3 (Limuthu Liyanage) · SIGN-UP PAGE (signup.html): a picture half on the left, the form on the right. ===== */
+/* ===== PART 3 (Limuthu Liyanage) · SIGN-UP PAGE (/signup): a picture half on the left, the form on the right. ===== */
 .signup{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100svh;padding-top:72px}
 .signup-art{position:relative;isolation:isolate;overflow:hidden;display:grid;place-items:center;align-content:center;gap:28px;padding:48px var(--gutter);border-right:1px solid var(--line);text-align:center}
 .signup-art img{width:min(80%,420px);height:auto;mix-blend-mode:screen}

@@ -19,7 +19,7 @@ const allowed = {
   sort: ['date', 'price'],
 };
 
-// Start with any filters that are already in the address bar (like events.html?city=Colombo).
+// Start with any filters that are already in the address bar (like /events?city=Colombo).
 function filtersFromAddress() {
   const params = new URLSearchParams(location.search);
   const filters = { ...emptyFilters };
@@ -149,7 +149,7 @@ export default function EventList({ page }) {
         {onHomePage && (
           <div className="more" id="moreWrap" hidden={list.length <= LIMIT}>
             <p id="moreCount" aria-live="polite">Showing {Math.min(LIMIT, list.length)} of {list.length}</p>
-            <a className="btn btn-line" id="more" href={`/events.html${query}`}>More Events</a>
+            <a className="btn btn-line" id="more" href={`/events${query}`}>More Events</a>
           </div>
         )}
 

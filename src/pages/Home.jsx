@@ -1,4 +1,4 @@
-// The home page (index.html): every section, top to bottom.
+// The home page (/): every section, top to bottom.
 import { useEffect } from 'react';
 import Hero from '../components/Hero.jsx';
 import Marquee from '../components/Marquee.jsx';

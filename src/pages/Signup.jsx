@@ -1,4 +1,4 @@
-// ===== PART 3 (Limuthu Liyanage) · SIGN-UP PAGE (signup.html). Checks the form and shows a "You're in" message.
+// ===== PART 3 (Limuthu Liyanage) · SIGN-UP PAGE (/signup). Checks the form and shows a "You're in" message.
 // This is a prototype, so nothing is sent anywhere and no password is saved. =====
 import { useEffect, useState } from 'react';
 
